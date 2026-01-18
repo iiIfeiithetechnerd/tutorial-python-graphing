@@ -1,0 +1,32 @@
+open command pallete (Ctrl+Shift+P or Cmd+Shift+P)
+Python: Create environment
+select venv or conda if you use it
+
+macOS/Linux: python3 -m venv .venv
+windows: python -m venv .venv
+
+open command pallete (Ctrl+Shift+P or Cmd+Shift+P)
+Python: Select Interpreter
+Select the file path (.venv/Scripts/python.exe on Windows,.venv/Scripts/python.exe on Windows, .venv/bin/python on macOS/Linux)
+
+
+
+to install packages:
+pip install <package_name>
+
+python --version
+python3 --version
+py --version (Windows only)
+
+
+make sure that you run this!
+source .venv/Scripts/activate
+
+python -m venv .venv
+
+python -m pip install matplotlib
+
+
+bad code:
+
+print("Watch hours: " + str(watch_hours))
